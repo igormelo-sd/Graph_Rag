@@ -2,7 +2,7 @@
 
 Rodada: v4b_teste_20261113_r1. Data: 17/11/2026. Avaliador: ChatGPT (IA).
 
-Foram lidas 150 respostas, correspondentes às mesmas 50 perguntas para os três RAGs da rodada. Cada resposta recebeu quatro notas de 0 a 2 (correção, apoio documental, completude e qualificação), evidências para os pontos obrigatórios e classificação da recuperação. A avaliação é assistida por IA e requer revisão humana antes de uso como resultado experimental definitivo.
+Foram lidas 150 respostas, correspondentes às mesmas 50 perguntas para os três RAGs da rodada. Cada resposta recebeu quatro notas de 0 a 2 (correção, apoio documental, completude e qualificação), evidências para os pontos obrigatórios e classificação da recuperação. A avaliação é assistida por IA. Depois da pontuação, o autor conferiu uma amostra de cerca de 10 das 150 respostas, sem encontrar divergências; as demais não passaram por revisão humana.
 
 ## Arquivos
 

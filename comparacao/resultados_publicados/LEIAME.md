@@ -24,8 +24,8 @@ Arquivos: `analise_teste_simple_graph.json` (r1-r3) e `analise_teste_r1_tres.jso
 
 graph_rag - simple_rag: +5 referências (IC95% 0 a +10); 6 perguntas a favor do graph, 1 contra, 43 empates;
 p (teste dos sinais) = 0,125. A diferença vem quase toda da categoria "integração" (+4). Não é significativa
-ao nível de 5%. Mede só a presença de referências no contexto, não a qualidade da resposta (isso depende da
-avaliação cega, ainda não feita).
+ao nível de 5%. Mede só a presença de referências no contexto, não a qualidade da resposta (ver
+"Avaliação de qualidade (r1)", abaixo).
 
 ## Arquivos desta pasta (gerados por `comparacao/avaliacao/publicar_resultados.py`)
 
@@ -44,4 +44,5 @@ O índice vetorial (`indice/`) não é versionado; reconstrua com `preparar` usa
 
 `avaliacao_assistida_ia_r1/`: ficha preenchida com assistência de IA para as 150 respostas da r1, com a chave A/B/C,
 verificação do corpus e `pontuacao.json` (saída de `comparacao/avaliacao/pontuar_tres.py`). Rubrica de 0 a 8:
-simple_rag 5,52; lexical_rag 5,50; graph_rag 5,50, sem diferença detectável. Sem revisão humana.
+simple_rag 5,52; lexical_rag 5,50; graph_rag 5,50, sem diferença detectável. Revisão humana apenas por amostragem: o autor
+conferiu cerca de 10 das 150 respostas, sem divergências.

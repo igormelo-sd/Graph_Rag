@@ -317,8 +317,9 @@ agregando as rodadas por pergunta).
   p = 0,77). Por categoria, o grafo foi melhor em *limites* (+1,0, 2 perguntas) e *integração* (+0,3) e pior em *síntese* (-0,6) e
   *numérica* (-0,6), com poucas perguntas por categoria. Não há diferença de qualidade detectável: o grafo colocou mais
   referências no contexto, mas isso não se traduziu em respostas melhores. Recuperação marcada "sim": 28, 28 e 29 de 50.
-- **Método da avaliação de qualidade:** rubrica de `avaliacao/rubrica.md` aplicada com assistência de IA, sem revisão humana,
-  em uma única rodada (r1); ajustes de gabarito aceitos nas T059 e T072 e cegamento não estrito na T002. Dados, chave e registro
+- **Método da avaliação de qualidade:** rubrica de `avaliacao/rubrica.md` aplicada com assistência de IA, em uma única
+  rodada (r1). O autor conferiu depois uma amostra de cerca de 10 das 150 respostas, sem divergências; as demais não passaram
+  por revisão humana. Ajustes de gabarito aceitos nas T059 e T072 e cegamento não estrito na T002. Dados, chave e registro
   em [`resultados_publicados/avaliacao_assistida_ia_r1/`](resultados_publicados/avaliacao_assistida_ia_r1/LEIA-ME.md).
 - **Custo:** a r1 (150 respostas) custou US$ 0,71 no painel da OpenAI.
 - **Execução:** a r3 do `graph_rag` foi interrompida em 18 de 50 perguntas (processo encerrado) e retomada no dia seguinte
